@@ -1,0 +1,29 @@
+{
+  "id": "com.videofix.premiereautosync",
+  "name": "VideoFix Auto-Sync",
+  "version": "1.0.0",
+  "main": "index.html",
+  "host": [
+    {
+      "app": "premierepro",
+      "minVersion": "25.2.0"
+    }
+  ],
+  "manifestVersion": 5,
+  "requiredPermissions": {
+    "localFileSystem": "fullAccess"
+  },
+  "entrypoints": [
+    {
+      "type": "panel",
+      "id": "autoSyncPanel",
+      "label": {
+        "default": "VideoFix Auto-Sync"
+      },
+      "minimumSize": {
+        "width": 320,
+        "height": 320
+      }
+    }
+  ]
+}
